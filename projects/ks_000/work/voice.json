@@ -1,0 +1,12 @@
+{
+ "voice": "am_michael",
+ "lang": "a",
+ "speed": 1.0,
+ "tempo": 1.05,
+ "gap": 0.45,
+ "tail": {
+  "file": "/Users/sahil/reels/projects/video_014/work/assembled.mov",
+  "in": 111.78,
+  "out": 115.36
+ }
+}

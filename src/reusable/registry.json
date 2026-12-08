@@ -1,0 +1,1222 @@
+{
+  "version": 1,
+  "readFirst": "Search name, purpose, category, or keywords. Open only the matching location and its required imports.",
+  "items": [
+    {
+      "name": "paper-scene-shell",
+      "purpose": "Clean paper canvas (legacy tint via wash prop), 60 px grid, top rail and scene header.",
+      "category": "shared-scene",
+      "location": "src/reusable/SceneShell.tsx",
+      "keywords": [
+        "background",
+        "canvas",
+        "clean",
+        "grid",
+        "header",
+        "paper",
+        "rail",
+        "scene"
+      ]
+    },
+    {
+      "name": "safe-area-layout-tokens",
+      "purpose": "Canvas, margins, caption band, and lower-third limits.",
+      "category": "shared-layout",
+      "location": "src/reusable/layout.ts",
+      "keywords": [
+        "safe-area",
+        "caption",
+        "canvas",
+        "layout",
+        "tokens"
+      ]
+    },
+    {
+      "name": "word-cue-timing",
+      "purpose": "Scene-local word-cued animation timing, plus createCueWarp to map authored cue times onto forced-aligned word onsets.",
+      "category": "shared-motion",
+      "location": "src/reusable/timing.ts",
+      "keywords": [
+        "alignment",
+        "animation",
+        "cue",
+        "entrance",
+        "onset",
+        "sync",
+        "timing",
+        "warp"
+      ]
+    },
+    {
+      "name": "poppins-font-gate",
+      "purpose": "Loads approved Poppins fonts before rendering. Every weight a scene names must also exist in the project's Remotion public/fonts; a missing weight silently falls back to Bold, not Regular.",
+      "category": "shared-typography",
+      "location": "src/reusable/FontGate.tsx",
+      "keywords": [
+        "font",
+        "poppins",
+        "render",
+        "typography"
+      ]
+    },
+    {
+      "name": "world-map-visual",
+      "purpose": "Configurable map with highlights, labels, dots, and arrows.",
+      "category": "shared-geography",
+      "location": "src/reusable/WorldMap.tsx",
+      "keywords": [
+        "map",
+        "world",
+        "geography",
+        "country",
+        "arrows",
+        "dots"
+      ]
+    },
+    {
+      "name": "natural-earth-world-geometry",
+      "purpose": "Natural Earth country paths and bank nodes for maps.",
+      "category": "shared-geography",
+      "location": "src/reusable/worldGeometry.ts",
+      "keywords": [
+        "map",
+        "geometry",
+        "natural-earth",
+        "country",
+        "paths",
+        "nodes"
+      ]
+    },
+    {
+      "name": "karaoke-caption-renderer",
+      "purpose": "Legacy two-line captions; defines the Caption/CaptionWord types. Prefer chunk-captions for new edits.",
+      "category": "shared-caption",
+      "location": "src/reusable/KaraokeCaption.tsx",
+      "keywords": [
+        "caption",
+        "karaoke",
+        "active-word",
+        "text",
+        "safe-area"
+      ]
+    },
+    {
+      "name": "convergence-diagram",
+      "purpose": "Radial many-inputs-to-one-hub diagram with cue-timed connectors and nodes.",
+      "category": "shared-motion",
+      "location": "src/reusable/ConvergenceDiagram.tsx",
+      "keywords": [
+        "diagram",
+        "converge",
+        "inputs",
+        "hub",
+        "radial",
+        "network",
+        "causes"
+      ]
+    },
+    {
+      "name": "quote-board",
+      "purpose": "Dark data board with one large tabular value, timestamp, footer, and trend line.",
+      "category": "shared-data",
+      "location": "src/reusable/QuoteBoard.tsx",
+      "keywords": [
+        "board",
+        "quote",
+        "price",
+        "rate",
+        "counter",
+        "data",
+        "timestamp",
+        "trend"
+      ]
+    },
+    {
+      "name": "cost-layer-stack",
+      "purpose": "Stacked add-on cost meter over a gold base value, each layer cue-timed.",
+      "category": "shared-data",
+      "location": "src/reusable/CostLayerStack.tsx",
+      "keywords": [
+        "cost",
+        "stack",
+        "layers",
+        "price",
+        "build-up",
+        "add-on",
+        "meter"
+      ]
+    },
+    {
+      "name": "dual-clock-timezone-header",
+      "purpose": "Configurable analog clock pair or group with time labels and a shared caption.",
+      "category": "shared-data",
+      "location": "src/reusable/ClockDial.tsx",
+      "keywords": [
+        "clock",
+        "time",
+        "timezone",
+        "session",
+        "auction",
+        "analog",
+        "header"
+      ]
+    },
+    {
+      "name": "order-equilibrium-balance",
+      "purpose": "Two-sided buy/sell order slips balancing on a beam scale into a result.",
+      "category": "shared-data",
+      "location": "src/reusable/OrderBalanceBoard.tsx",
+      "keywords": [
+        "order",
+        "balance",
+        "equilibrium",
+        "buy",
+        "sell",
+        "auction",
+        "scale",
+        "matching"
+      ]
+    },
+    {
+      "name": "bilateral-trade-conduit",
+      "purpose": "Two institutional nodes exchanging a token along a bidirectional channel.",
+      "category": "shared-motion",
+      "location": "src/reusable/BilateralConduit.tsx",
+      "keywords": [
+        "bilateral",
+        "trade",
+        "conduit",
+        "otc",
+        "exchange",
+        "nodes",
+        "channel",
+        "token"
+      ]
+    },
+    {
+      "name": "gold-finance-primitives",
+      "purpose": "Gold bars, bullion stacks, cash stacks, bank nodes, and flow arrows.",
+      "category": "gold-files",
+      "location": "src/series/gold/reusables/GoldPrimitives.tsx",
+      "keywords": [
+        "gold",
+        "bullion",
+        "cash",
+        "bank",
+        "money",
+        "flow"
+      ]
+    },
+    {
+      "name": "gold-talking-head-money-hook",
+      "purpose": "Talking-head hook overlay with floating notes and a hero word.",
+      "category": "gold-files",
+      "location": "src/series/gold/reusables/MoneyOverlay.tsx",
+      "keywords": [
+        "gold",
+        "money",
+        "hook",
+        "face",
+        "overlay",
+        "billions"
+      ]
+    },
+    {
+      "name": "equation-dock-bar",
+      "purpose": "Universal mathematical and financial equation bar with token chips and operators.",
+      "category": "shared-data",
+      "location": "src/reusable/EquationBar.tsx",
+      "keywords": [
+        "equation",
+        "formula",
+        "math",
+        "tokens",
+        "bar",
+        "dock"
+      ]
+    },
+    {
+      "name": "gold-vault-ring",
+      "purpose": "Signature series spinning concentric vault gear ring with radial ticks.",
+      "category": "gold-files",
+      "location": "src/series/gold/reusables/VaultRing.tsx",
+      "keywords": [
+        "gold",
+        "vault",
+        "ring",
+        "gear",
+        "spin",
+        "watermark"
+      ]
+    },
+    {
+      "name": "gold-encrypted-card",
+      "purpose": "Confidential blurred formula preview card with padlock and decryption progress.",
+      "category": "gold-files",
+      "location": "src/series/gold/reusables/EncryptedCard.tsx",
+      "keywords": [
+        "gold",
+        "encrypted",
+        "blurred",
+        "formula",
+        "dossier",
+        "teaser",
+        "progress"
+      ]
+    },
+    {
+      "name": "animated-ticker-table",
+      "purpose": "Sliding data ticker table with fixed header, status pills, and active row pulse.",
+      "category": "shared-data",
+      "location": "src/reusable/TickerTable.tsx",
+      "keywords": [
+        "table",
+        "ticker",
+        "backtest",
+        "data",
+        "sliding",
+        "rows",
+        "error",
+        "status"
+      ]
+    },
+    {
+      "name": "sensitivity-drift-cone",
+      "purpose": "Uncertainty and forecasting error cone with diverging bounds and oscillating line.",
+      "category": "shared-data",
+      "location": "src/reusable/SensitivityCone.tsx",
+      "keywords": [
+        "cone",
+        "sensitivity",
+        "error",
+        "drift",
+        "forecast",
+        "bounds",
+        "uncertainty"
+      ]
+    },
+    {
+      "name": "gold-files-banner-lockup",
+      "purpose": "Signature The Gold Files series banner with gold divider rule and episode tag.",
+      "category": "gold-files",
+      "location": "src/series/gold/reusables/GoldFilesBanner.tsx",
+      "keywords": [
+        "gold",
+        "banner",
+        "series",
+        "title",
+        "sting",
+        "lockup",
+        "episode"
+      ]
+    },
+    {
+      "name": "katha-design-tokens",
+      "purpose": "Katha Srijana canvas, layout, type, caption, colour, motion and audio values (mirror of src/theme.ts katha).",
+      "category": "shared-brand",
+      "location": "brand/DESIGN_TOKENS.json",
+      "keywords": [
+        "brand",
+        "tokens",
+        "canvas",
+        "layout",
+        "color",
+        "motion",
+        "audio"
+      ]
+    },
+    {
+      "name": "natural-earth-country-source",
+      "purpose": "Licensed public-domain country geometry source for generated maps.",
+      "category": "shared-geography-source",
+      "location": "assets/graphics/natural-earth/ne_110m_admin_0_countries.geojson",
+      "keywords": [
+        "map",
+        "geometry",
+        "natural-earth",
+        "geojson",
+        "countries"
+      ]
+    },
+    {
+      "name": "nepse-files-intro",
+      "purpose": "Signature 5.4s animated series intro generator producing dossier folder unfolding video and sound.",
+      "category": "nepse-files",
+      "location": "src/series/nepse_files/nepse_files_intro.py",
+      "keywords": [
+        "nepse",
+        "intro",
+        "generator",
+        "dossier",
+        "candles",
+        "animation",
+        "series"
+      ]
+    },
+    {
+      "name": "candlestick-progression-board",
+      "purpose": "Configurable candlestick chart with wicks, trendline overlay, and volume histogram.",
+      "category": "shared-data",
+      "location": "src/reusable/CandlestickBoard.tsx",
+      "keywords": [
+        "candlestick",
+        "chart",
+        "trading",
+        "volume",
+        "trendline",
+        "wicks",
+        "technical-analysis"
+      ]
+    },
+    {
+      "name": "hook-duality-dilemma-card",
+      "purpose": "Chest-safe hook overlays featuring headroom lockup, candlestick metric cards, dual-split VS board, and question badge.",
+      "category": "shared-motion",
+      "location": "src/reusable/HookDualityCard.tsx",
+      "keywords": [
+        "hook",
+        "duality",
+        "candlestick",
+        "contrast",
+        "loss",
+        "profit",
+        "split",
+        "question"
+      ]
+    },
+    {
+      "name": "locked-framework-dossier",
+      "purpose": "Classified locked formula/framework dossier card with gold padlock, security pill, and preview factor chips.",
+      "category": "shared-data",
+      "location": "src/reusable/LockedDossierCard.tsx",
+      "keywords": [
+        "locked",
+        "dossier",
+        "framework",
+        "padlock",
+        "confidential",
+        "factors",
+        "suspense"
+      ]
+    },
+    {
+      "name": "cue-motion-kit",
+      "purpose": "Word-cued easing/keyframes plus focal camera (zoom to the thing being said, clipped above captions), whip, soft dip, flash, stamp and arrow primitives.",
+      "category": "shared-motion",
+      "location": "src/reusable/motion.tsx",
+      "keywords": [
+        "camera",
+        "zoom",
+        "focal",
+        "whip",
+        "dip",
+        "flash",
+        "stamp",
+        "arrow",
+        "keyframes",
+        "easing",
+        "transition"
+      ]
+    },
+    {
+      "name": "kinetic-headline",
+      "purpose": "Kinetic headline: words rise from a mask on their own cue with rule-7 contrast (gold+stroke keywords, italic connecting words); calm and on-footage modes.",
+      "category": "shared-typography",
+      "location": "src/reusable/KineticHeadline.tsx",
+      "keywords": [
+        "kinetic",
+        "typography",
+        "headline",
+        "keyword",
+        "gold",
+        "stroke",
+        "calm",
+        "hook"
+      ]
+    },
+    {
+      "name": "chunk-captions",
+      "purpose": "Short word-chunk captions (≤3 words default) with 2-frame fades, gap bridging, active-word spring and gold keywords; expects forced-aligned word times.",
+      "category": "shared-caption",
+      "location": "src/reusable/ChunkCaptions.tsx",
+      "keywords": [
+        "caption",
+        "chunk",
+        "subtitle",
+        "active-word",
+        "keyword",
+        "short",
+        "safe-area"
+      ]
+    },
+    {
+      "name": "live-candle-stage",
+      "purpose": "Single large candle built live from a price path with word-locked price pins, crosshair needle, braces, edge OPEN/CLOSE tags, giant ticker and buyers/sellers meter.",
+      "category": "shared-data",
+      "location": "src/reusable/LiveCandleStage.tsx",
+      "keywords": [
+        "candlestick",
+        "candle",
+        "ohlc",
+        "price",
+        "pin",
+        "needle",
+        "ticker",
+        "wick",
+        "body",
+        "buyers",
+        "sellers",
+        "nepse"
+      ]
+    },
+    {
+      "name": "nepse-files-intro-lockup",
+      "purpose": "Calm Remotion series intro on clean paper: brand candles, EPISODE pill and NEPSE FILES wordmark cued to the spoken welcome line; episode and subtitle are props.",
+      "category": "nepse-files",
+      "location": "src/series/nepse_files/NepseFilesIntroLockup.tsx",
+      "keywords": [
+        "nepse",
+        "intro",
+        "series",
+        "lockup",
+        "episode",
+        "wordmark",
+        "remotion"
+      ]
+    },
+    {
+      "name": "face-plate",
+      "purpose": "Graded talking-head plate (work/public/face.mp4) with keyframed zoom on the eyes and a lower scrim for chest-zone overlays.",
+      "category": "shared-scene",
+      "location": "src/reusable/FacePlate.tsx",
+      "keywords": [
+        "face",
+        "talking-head",
+        "plate",
+        "zoom",
+        "punch",
+        "footage",
+        "scrim"
+      ]
+    },
+    {
+      "name": "poppins-font-family",
+      "purpose": "Approved Poppins weights 400–900 (Regular, Medium, SemiBold, Bold, ExtraBold, Black); linked into every project's public/fonts.",
+      "category": "shared-typography",
+      "location": "brand/typography/README.md",
+      "keywords": [
+        "font",
+        "poppins",
+        "typography",
+        "weights",
+        "ttf"
+      ]
+    },
+    {
+      "name": "music-library",
+      "purpose": "Licensed background beds (Kevin MacLeod CC BY 4.0 set + in-house) with length, mood and usage notes; pick by name in work/audio.json.",
+      "category": "shared-music",
+      "location": "assets/audio/music/README.md",
+      "keywords": [
+        "music",
+        "bed",
+        "score",
+        "background",
+        "suspense",
+        "calm",
+        "upbeat",
+        "cc-by"
+      ]
+    },
+    {
+      "name": "sfx-library",
+      "purpose": "Levelled in-house SFX pack (whoosh, pop, chime, hit, risers, tick, thud, sub, tap, snap, glitch, gate, counters, stings) addressed by type in work/sfx.json.",
+      "category": "shared-sfx",
+      "location": "assets/audio/sfx/README.md",
+      "keywords": [
+        "sfx",
+        "whoosh",
+        "pop",
+        "chime",
+        "impact",
+        "riser",
+        "tick",
+        "stamp",
+        "sub",
+        "tap",
+        "sting",
+        "counter",
+        "heartbeat",
+        "crack"
+      ]
+    },
+    {
+      "name": "grain-texture",
+      "purpose": "Subtle film-grain overlay texture.",
+      "category": "shared-brand",
+      "location": "assets/overlays/grain.png",
+      "keywords": [
+        "grain",
+        "texture",
+        "overlay",
+        "film"
+      ]
+    },
+    {
+      "name": "finance-line-icons",
+      "purpose": "Animated 100x100 line icons for finance explainers on paper: earnings bars, debt, cash flow, statements, valuation dial, news, sentiment, policy, globe, factory, dam, cement, person, lens, volume, candles.",
+      "category": "shared-visual",
+      "location": "src/reusable/FinanceIcons.tsx",
+      "keywords": [
+        "icons",
+        "finance",
+        "earnings",
+        "debt",
+        "cashflow",
+        "valuation",
+        "news",
+        "sentiment",
+        "policy",
+        "sector",
+        "fundamentals",
+        "signals"
+      ]
+    },
+    {
+      "name": "paper-ui-kit",
+      "purpose": "Cue-timed paper primitives: Card, Chip, Pop number, Eyebrow, HArrow, Meter; Cam scene camera (word-keyed push/pan), GoldDust ambient particles, useClock + CueWarpContext (authored→tightened timeline).",
+      "category": "shared-motion",
+      "location": "src/reusable/PaperKit.tsx",
+      "keywords": [
+        "card",
+        "chip",
+        "pill",
+        "number",
+        "label",
+        "arrow",
+        "meter",
+        "progress",
+        "paper",
+        "ui",
+        "kit",
+        "camera",
+        "push",
+        "particles",
+        "warp"
+      ]
+    },
+    {
+      "name": "balance-scale",
+      "purpose": "Beam scale with two pans holding any item, label and footer chip; tilt (deg) tips toward the heavier / more valuable side.",
+      "category": "shared-data",
+      "location": "src/reusable/BalanceScale.tsx",
+      "keywords": [
+        "balance",
+        "scale",
+        "beam",
+        "compare",
+        "weight",
+        "value",
+        "versus",
+        "tilt"
+      ]
+    },
+    {
+      "name": "showreel-kit",
+      "purpose": "Pitch/portfolio primitives: PhoneClip (looping muted clip in a phone bezel), StepRail (pipeline progress pills), WipeCompare (before/after video wipe, e.g. raw vs graded), ProfileCard (avatar, handle, counting stats), ContactPill (DM/number pill).",
+      "category": "shared-motion",
+      "location": "src/reusable/ShowreelKit.tsx",
+      "keywords": [
+        "phone",
+        "mockup",
+        "clip",
+        "portfolio",
+        "showreel",
+        "pitch",
+        "rail",
+        "steps",
+        "wipe",
+        "before-after",
+        "grade",
+        "profile",
+        "stats",
+        "contact",
+        "dm",
+        "cta"
+      ]
+    },
+    {
+      "name": "step-bars",
+      "purpose": "Rate/level staircase: bars rise on cue from a baseline with value and period labels; dashed bar marks a projected step.",
+      "category": "shared-data",
+      "location": "src/reusable/StepBars.tsx",
+      "keywords": [
+        "bars",
+        "steps",
+        "rate",
+        "interest",
+        "staircase",
+        "projection",
+        "fed",
+        "levels"
+      ]
+    },
+    {
+      "name": "price-level-chart",
+      "purpose": "Support/resistance chart: self-drawing price path (by length or point index), horizontal levels with zone band and value tag, role-reversal colour/label flip, crack, bounce rings, y-grid and x labels.",
+      "category": "shared-data",
+      "location": "src/reusable/PriceLevelChart.tsx",
+      "keywords": [
+        "support",
+        "resistance",
+        "level",
+        "zone",
+        "breakout",
+        "flip",
+        "chart",
+        "nepse",
+        "price",
+        "path"
+      ]
+    },
+    {
+      "name": "medical-anatomy-palette",
+      "purpose": "Series-only anatomy colours (myocardium, arterial/venous, plaque, platelet, fibrin, ischemic, necrotic, steel, balloon); brand tokens untouched.",
+      "category": "medical",
+      "location": "src/series/medical/palette.ts",
+      "keywords": [
+        "medical",
+        "anatomy",
+        "palette",
+        "colors",
+        "blood",
+        "tissue"
+      ]
+    },
+    {
+      "name": "medical-heart-anatomy",
+      "purpose": "Layered SVG anterior heart with lub-dub beat, coronaries that draw on (LAD/LCx/RCA), flow particles, vessel highlight, clot marker and LAD-territory ischemia spread; ladPoint() for camera zooms.",
+      "category": "medical",
+      "location": "src/series/medical/HeartAnatomy.tsx",
+      "keywords": [
+        "medical",
+        "heart",
+        "cardiac",
+        "coronary",
+        "artery",
+        "lad",
+        "ischemia",
+        "beat",
+        "anatomy"
+      ]
+    },
+    {
+      "name": "medical-artery-long-section",
+      "purpose": "Signature lengthwise coronary cut-away: flowing RBCs, LDL entry, macrophages/foam cells, plaque + fibrous cap, rupture, platelets, fibrin clot, guidewire, balloon, stent; all 0..1 stage props; callout labels with out/size.",
+      "category": "medical",
+      "location": "src/series/medical/ArteryLongSection.tsx",
+      "keywords": [
+        "medical",
+        "artery",
+        "atherosclerosis",
+        "plaque",
+        "rupture",
+        "clot",
+        "thrombus",
+        "stent",
+        "balloon",
+        "angioplasty",
+        "pci",
+        "blood"
+      ]
+    },
+    {
+      "name": "medical-wall-wavefront",
+      "purpose": "Left-ventricle wall slice where necrosis advances endocardium→epicardium, with ischemic-minutes clock badge; labelScale for phone legibility.",
+      "category": "medical",
+      "location": "src/series/medical/WallWavefront.tsx",
+      "keywords": [
+        "medical",
+        "myocardium",
+        "necrosis",
+        "wavefront",
+        "infarct",
+        "time-is-muscle",
+        "clock"
+      ]
+    },
+    {
+      "name": "medical-symptom-body",
+      "purpose": "Line-art upper body with cue-timed glowing symptom zones (chest, left arm, jaw, back inset, breath = lungs pulsing, sweat = falling drops) and labels; labelScale.",
+      "category": "medical",
+      "location": "src/series/medical/SymptomBody.tsx",
+      "keywords": [
+        "medical",
+        "symptoms",
+        "body",
+        "pain",
+        "chest",
+        "arm",
+        "jaw",
+        "back",
+        "warning-signs"
+      ]
+    },
+    {
+      "name": "medical-ecg-trace",
+      "purpose": "Monitor-style ECG sweep on paper: PQRST beats at a bpm, fading tail (fade, stroke), glowing write head, optional flatline time and ST-elevation (stAt) for heart-attack moments; feed t backwards for a rewind.",
+      "category": "medical",
+      "location": "src/series/medical/EcgTrace.tsx",
+      "keywords": [
+        "medical",
+        "ecg",
+        "ekg",
+        "heartbeat",
+        "monitor",
+        "pulse",
+        "line"
+      ]
+    },
+    {
+      "name": "medical-flow-integral",
+      "purpose": "integrateKeys(): distance under a piecewise-linear speed curve, for smooth slow-down/stop of flowing particles (ArteryLongSection flowPhase).",
+      "category": "medical",
+      "location": "src/series/medical/flow.ts",
+      "keywords": [
+        "flow",
+        "speed",
+        "integral",
+        "particles",
+        "slow",
+        "stop",
+        "phase"
+      ]
+    },
+    {
+      "name": "ai-voiceover",
+      "purpose": "reel.py voice NNN: script.md / work/tts_script.txt → work/voiceover.wav with local Kokoro-82M (mlx-audio), plus a black plate so prep/align/mix run unchanged.",
+      "category": "shared-audio",
+      "location": "scripts/tts.py",
+      "keywords": [
+        "tts",
+        "voice",
+        "voiceover",
+        "ai",
+        "kokoro",
+        "narration",
+        "no-recording",
+        "kokoro"
+      ]
+    },
+    {
+      "name": "medical-kit-preview",
+      "purpose": "Standalone MedicalKit Remotion entry that animates every medical component through its full range (stills for QA).",
+      "category": "medical",
+      "location": "src/series/medical/preview/Preview.tsx",
+      "keywords": [
+        "medical",
+        "preview",
+        "qa",
+        "stills",
+        "kit"
+      ]
+    },
+    {
+      "name": "people-grid",
+      "purpose": "\"1 in N\" pictogram: person icons pop in, every N-th fills with the highlight colour on its cue; big label + sub line.",
+      "category": "data",
+      "location": "src/reusable/PeopleGrid.tsx",
+      "keywords": [
+        "pictogram",
+        "1 in 4",
+        "people",
+        "icons",
+        "statistic",
+        "share"
+      ]
+    },
+    {
+      "name": "safe-zone-guide",
+      "purpose": "QA overlay that shades phone UI zones (back button, description, right rail) and outlines content/caption boxes from PLATFORM_SAFE; pass show via --props guide.",
+      "category": "layout",
+      "location": "src/reusable/SafeZoneGuide.tsx",
+      "keywords": [
+        "safe zone",
+        "platform ui",
+        "qa",
+        "reels",
+        "tiktok",
+        "overlay"
+      ]
+    },
+    {
+      "name": "south-asia-geometry",
+      "purpose": "Natural Earth South Asia country outlines (Nepal, India, Pakistan, Bangladesh, Bhutan, Sri Lanka, Afghanistan, Myanmar, China) + southAsiaPoint(lon, lat) projection.",
+      "category": "data",
+      "location": "src/reusable/southAsiaGeometry.ts",
+      "keywords": [
+        "map",
+        "south asia",
+        "nepal",
+        "india",
+        "geometry",
+        "country"
+      ]
+    },
+    {
+      "name": "phone-dial",
+      "purpose": "Emergency-number call card: digits key in on their spoken onsets, call button rings, optional alternative chip (e.g. nearest hospital).",
+      "category": "ui",
+      "location": "src/reusable/PhoneDial.tsx",
+      "keywords": [
+        "phone",
+        "dial",
+        "emergency",
+        "102",
+        "ambulance",
+        "call",
+        "hotline"
+      ]
+    },
+    {
+      "name": "face-card",
+      "purpose": "Presenter sign-off: talking-head plate in a rounded card on paper with an ECG-blip name strip; use inside a Sequence at the clip's real start.",
+      "category": "face",
+      "location": "src/reusable/FaceCard.tsx",
+      "keywords": [
+        "face",
+        "presenter",
+        "sign-off",
+        "outro",
+        "name",
+        "card",
+        "ending"
+      ]
+    },
+    {
+      "name": "body-scan",
+      "purpose": "Semi-real torso on paper with X-ray scan sweep, translucent reveal of ribs/lungs, beating heart glow and an exponential dive into the heart (aligns with HeartAnatomy size 860 at 540,860; reverse for endings).",
+      "category": "medical",
+      "location": "src/series/medical/BodyScan.tsx",
+      "keywords": [
+        "body",
+        "x-ray",
+        "scan",
+        "torso",
+        "dive",
+        "heart",
+        "ribs",
+        "medical"
+      ]
+    },
+    {
+      "name": "artery-flythrough-3d",
+      "purpose": "Procedural three.js coronary fly-through (@remotion/three, render with --gl=angle): tumbling RBCs, LDL, plaque bulge, cap rupture, platelets, fibrin clot, stent lattice, all 0..1 props.",
+      "category": "medical",
+      "location": "src/series/medical/three/ArteryFlythrough3D.tsx",
+      "keywords": [
+        "3d",
+        "artery",
+        "blood",
+        "vessel",
+        "plaque",
+        "clot",
+        "stent",
+        "three.js",
+        "medical"
+      ]
+    },
+    {
+      "name": "artery-3d-preview",
+      "purpose": "Standalone Artery3D Remotion entry animating ArteryFlythrough3D through every state (stills for QA, --gl=angle).",
+      "category": "medical",
+      "location": "src/series/medical/three/preview/Preview.tsx",
+      "keywords": [
+        "medical",
+        "3d",
+        "preview",
+        "qa"
+      ]
+    },
+    {
+      "name": "body-kit-preview",
+      "purpose": "Standalone BodyKit Remotion entry: scan → reveal → dive → heart crossfade (stills for QA).",
+      "category": "medical",
+      "location": "src/series/medical/preview/BodyPreview.tsx",
+      "keywords": [
+        "medical",
+        "body",
+        "preview",
+        "qa"
+      ]
+    },
+    {
+      "name": "pulse-rings",
+      "purpose": "Heartbeat/sonar rings rippling out from a point on a period; strength fades them (alarm, calm beat, 'reaches the whole body').",
+      "category": "motion",
+      "location": "src/reusable/PulseRings.tsx",
+      "keywords": [
+        "pulse",
+        "ripple",
+        "rings",
+        "heartbeat",
+        "sonar",
+        "alarm"
+      ]
+    },
+    {
+      "name": "rewind-dial",
+      "purpose": "Turn-back-time dial around a point: tick ring spins anticlockwise while a red arrow arc sweeps back; for 'years earlier' / rewind beats.",
+      "category": "motion",
+      "location": "src/reusable/RewindDial.tsx",
+      "keywords": [
+        "rewind",
+        "time",
+        "clock",
+        "dial",
+        "years",
+        "earlier",
+        "back"
+      ]
+    },
+    {
+      "name": "katha-mark",
+      "purpose": "कथा logo: teal disc with white Devanagari; corner watermark (default) or inline lockup for end cards.",
+      "category": "brand",
+      "location": "src/reusable/KathaMark.tsx",
+      "keywords": [
+        "brand",
+        "katha",
+        "logo",
+        "watermark",
+        "end card",
+        "lockup"
+      ]
+    },
+    {
+      "name": "katha-sky",
+      "purpose": "Signature Katha background: night (stars, moon, grain) → day (lokta cream) by `day` 0..1, with a marigold sun rising through the transition.",
+      "category": "brand",
+      "location": "src/reusable/KathaSky.tsx",
+      "keywords": [
+        "background",
+        "night",
+        "day",
+        "sunrise",
+        "sunset",
+        "stars",
+        "moon",
+        "lokta",
+        "transition"
+      ]
+    },
+    {
+      "name": "katha-end-card",
+      "purpose": "Closing card: कथा mark, 'Made by Katha Srijana', DM REEL chip, handle; night or day.",
+      "category": "brand",
+      "location": "src/reusable/KathaEndCard.tsx",
+      "keywords": [
+        "end card",
+        "outro",
+        "cta",
+        "logo",
+        "dm reel"
+      ]
+    },
+    {
+      "name": "compass",
+      "purpose": "Line-art compass rose with N/E/S/W, swinging needle, glowing cardinal and direction tags.",
+      "category": "object-metaphor",
+      "location": "src/reusable/Compass.tsx",
+      "keywords": [
+        "compass",
+        "direction",
+        "north",
+        "south",
+        "needle",
+        "vastu"
+      ]
+    },
+    {
+      "name": "log-ladder",
+      "purpose": "'How many times stronger' bars on a log scale with counting ×N labels; bars beyond the chart break off the top.",
+      "category": "chart",
+      "location": "src/reusable/LogLadder.tsx",
+      "keywords": [
+        "log scale",
+        "comparison",
+        "times stronger",
+        "bars",
+        "ratio",
+        "counter",
+        "magnitude"
+      ]
+    },
+    {
+      "name": "photo-plate",
+      "purpose": "Full-bleed licensed photo with eased camera move (scale + focal point), Katha grade, vignette and caption-safe bottom fade.",
+      "category": "scene",
+      "location": "src/reusable/PhotoPlate.tsx",
+      "keywords": [
+        "photo",
+        "ken burns",
+        "camera move",
+        "background",
+        "licensed image",
+        "scene"
+      ]
+    },
+    {
+      "name": "road-sign",
+      "purpose": "3D road-sign medallions with metal rim, gloss and swing: no-horn, no-stopping, no-entry, traffic light, helmet, seat belt, drink.",
+      "category": "icon",
+      "location": "src/reusable/RoadSign.tsx",
+      "keywords": [
+        "traffic",
+        "road sign",
+        "law",
+        "rule",
+        "medallion",
+        "3d icon",
+        "offence"
+      ]
+    },
+    {
+      "name": "fine-tally",
+      "purpose": "Interactive 'count your fines': FineHud running total with pips, FineTicket with tiered amounts, CLASS stamps and a 'Rs ?' viewer-total mode.",
+      "category": "chart",
+      "location": "src/reusable/FineTally.tsx",
+      "keywords": [
+        "fine",
+        "penalty",
+        "tally",
+        "counter",
+        "ticket",
+        "receipt",
+        "total",
+        "legal",
+        "cost"
+      ]
+    },
+    {
+      "name": "rider",
+      "purpose": "Suman: shaded side-view scooter rider with 8 facial moods, blink, helmet on/off/on-mirror, sunglasses, honk waves, wobble, night headlight.",
+      "category": "character",
+      "location": "src/reusable/Rider.tsx",
+      "keywords": [
+        "character",
+        "scooter",
+        "bike",
+        "rider",
+        "emotion",
+        "face",
+        "mood",
+        "traffic",
+        "story"
+      ]
+    },
+    {
+      "name": "street-stage",
+      "purpose": "Light side-view Kathmandu street with parallax hills/buildings/pagoda/wires, shaded cars/micro/bike, waving friend, sign pole, night mode.",
+      "category": "scene",
+      "location": "src/reusable/StreetStage.tsx",
+      "keywords": [
+        "street",
+        "kathmandu",
+        "road",
+        "city",
+        "background",
+        "traffic",
+        "parallax",
+        "night"
+      ]
+    },
+    {
+      "name": "photo-card",
+      "purpose": "Real photo as a printed card on paper: white border, tape, tilt, drop-in and slow inner push to a focal point.",
+      "category": "scene",
+      "location": "src/reusable/PhotoCard.tsx",
+      "keywords": [
+        "photo",
+        "polaroid",
+        "card",
+        "image",
+        "licensed",
+        "real",
+        "day"
+      ]
+    },
+    {
+      "name": "callout",
+      "purpose": "Explainer label with drawing leader line (dot, elbow, uppercase chip) on the 1080x1920 canvas.",
+      "category": "label",
+      "location": "src/reusable/Callout.tsx",
+      "keywords": [
+        "label",
+        "leader line",
+        "annotation",
+        "callout",
+        "pointer"
+      ]
+    },
+    {
+      "name": "nepal-map",
+      "purpose": "Nepal outline card with dropping pin, pulse rings and label chip (default Kathmandu).",
+      "category": "map",
+      "location": "src/reusable/NepalMap.tsx",
+      "keywords": [
+        "nepal",
+        "map",
+        "kathmandu",
+        "pin",
+        "location"
+      ]
+    },
+    {
+      "name": "lane-diagram",
+      "purpose": "Top-down two-lane road (left-hand traffic): flow arrows, hero scooter cuts into oncoming lane, near-miss warning.",
+      "category": "diagram",
+      "location": "src/reusable/LaneDiagram.tsx",
+      "keywords": [
+        "road",
+        "lane",
+        "top-down",
+        "traffic",
+        "wrong side",
+        "diagram",
+        "explainer"
+      ]
+    },
+    {
+      "name": "home-door",
+      "purpose": "Night house front: brick wall, Newari door frame, warm lit doorway with waiting mother silhouette, lattice window, light spill.",
+      "category": "scene",
+      "location": "src/reusable/HomeDoor.tsx",
+      "keywords": [
+        "home",
+        "door",
+        "mother",
+        "night",
+        "emotion",
+        "family",
+        "waiting"
+      ]
+    },
+    {
+      "name": "story-props",
+      "purpose": "Shaded story props: StopHand (traffic-police glove), StringLights (party bulbs), DrinkGlass.",
+      "category": "prop",
+      "location": "src/reusable/StoryProps.tsx",
+      "keywords": [
+        "hand",
+        "stop",
+        "police",
+        "party",
+        "lights",
+        "drink",
+        "glass",
+        "prop"
+      ]
+    }
+  ]
+}

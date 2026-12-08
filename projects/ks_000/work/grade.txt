@@ -1,0 +1,1 @@
+crop=550:978:248:440,unsharp=5:5:0.5:5:5:0,scale=1080:1920:flags=lanczos,setsar=1

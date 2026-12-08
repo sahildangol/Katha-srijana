@@ -1,0 +1,32 @@
+node_modules/
+dist/
+build/
+.remotion/
+.DS_Store
+.env
+.venv
+.venv-tts
+__pycache__/
+*.pyc
+
+# Temporary renders & frames (keep only final output and input assets)
+projects/*
+outputs/*
+.impeccable
+
+# Editor-derived artifacts
+*.swp
+projects/*/work/renders/
+projects/*/work/qc_frames/
+projects/*/work/public/
+projects/*/work/*.wav
+projects/*/work/**/*.wav
+projects/input/*.mp4
+# Katha: keep project inputs, code, cues and post copy; drop heavy media
+!projects/*/
+projects/*/work/*.mov
+projects/*/work/*.mp4
+projects/*/work/tts_cache/
+projects/*/work/align/
+!outputs/*/
+outputs/*/*.mp4

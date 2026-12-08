@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "Katha Srijana",
+    "handle": "@katha.srijana",
+    "tagline": "Brand stories, told in Reels",
+    "logo": "brand/logos/katha-mark.png",
+    "doc": "brand/BRAND.md"
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspectRatio": "9:16"
+  },
+  "layout": {
+    "marginX": 72,
+    "topSafe": 180,
+    "contentTop": 430,
+    "lowerThirdMaxY": 1290,
+    "captionBottom": 480,
+    "captionBand": [
+      1327,
+      1440
+    ],
+    "platformUiReservedBottom": 480
+  },
+  "typography": {
+    "family": "Poppins",
+    "scripts": [
+      "Latin",
+      "Devanagari"
+    ],
+    "files": "public/fonts/Poppins-*.ttf"
+  },
+  "captions": {
+    "maxWordsPerChunk": 3,
+    "activeColorOnLight": "#1C5E60",
+    "activeColorOnFootage": "#8FD0CD",
+    "keywordColor": "#FFB627",
+    "textOnLight": "#14201F",
+    "textOnFootage": "#FFFFFF"
+  },
+  "colors": {
+    "teal": "#2B8A8C",
+    "tealDeep": "#1C5E60",
+    "tealLight": "#8FD0CD",
+    "marigold": "#FFB627",
+    "marigoldDeep": "#B36F00",
+    "sindoor": "#D7372F",
+    "lokta": "#F4EEE2",
+    "night": "#0E1A1C",
+    "ink": "#14201F",
+    "muted": "#6B726C",
+    "positive": "#2F9E6B",
+    "white": "#FFFFFF"
+  },
+  "motion": {
+    "entranceSeconds": [
+      0.4,
+      0.8
+    ],
+    "minHoldSeconds": 1.2,
+    "microPushIn": [
+      1.018,
+      1.0
+    ]
+  },
+  "audio": {
+    "integratedLoudnessLufs": -13.7,
+    "truePeakDbtp": -1.5,
+    "musicGain": 0.612,
+    "musicLowPassHz": 9500,
+    "musicHighPassHz": 80,
+    "duckRatio": 4,
+    "voicePriority": "dominant"
+  },
+  "editor": {
+    "mixSampleRate": 48000,
+    "mixChannels": 2,
+    "voiceHighPassHz": 75,
+    "musicDuckThreshold": 0.015,
+    "musicDuckAttackMs": 12,
+    "musicDuckReleaseMs": 420
+  }
+}
