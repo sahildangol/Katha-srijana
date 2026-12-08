@@ -1,7 +1,7 @@
 # Post — ks_001: Suman's fines
 
-- **File:** outputs/ks_001/final.mp4 · **Cover:** outputs/ks_001/cover.jpg (28.2 s, Suman in sunglasses, helmet on the mirror)
-- **AI label:** yes on TikTok (AI narrator voice); IG/FB optional (voice only, illustrated character) · **Music:** "Dreamer" Kevin MacLeod (incompetech.com), CC BY 4.0
+- **File:** outputs/ks_001/final.mp4 · **Cover:** outputs/ks_001/cover.jpg (re-export from the hook: big Rs 3,000 over Suman in sunglasses)
+- **AI label:** yes on TikTok (AI narrator voice); IG/FB optional (voice only, illustrated character) · **Music:** "Clear Air" Kevin MacLeod (incompetech.com), CC BY 4.0
 - **Photo credits:** Vysakh Premkumar, Sergey Ashmarin (Wikimedia Commons, CC BY-SA)
 
 ## Instagram
@@ -29,7 +29,7 @@ Source: Nepal Police fine schedule (Sec. 164(1)). General info, not legal advice
 
 ## YouTube Shorts
 - **Title:** Suman's fines: 6 Kathmandu driving habits that cost you #Shorts
-- **Description:** Horn, stopping mid-road, wrong side, police signal, helmet, drink driving: what each costs under Sec. 164(1) (Nepal Police fine schedule). General info, not legal advice. Music: "Dreamer" Kevin MacLeod, CC BY 4.0. Photos: Wikimedia Commons contributors (CC).
+- **Description:** Horn, stopping mid-road, wrong side, police signal, helmet, drink driving: what each costs under Sec. 164(1) (Nepal Police fine schedule). General info, not legal advice. Music: "Clear Air" Kevin MacLeod, CC BY 4.0. Photos: Wikimedia Commons contributors (CC).
 
 ## Footer (all platforms)
 🎬 Made by Katha Srijana: brand stories, told in reels.

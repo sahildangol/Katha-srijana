@@ -18,3 +18,4 @@
 
 Add a row before using any new downloaded asset.
 - assets/graphics/kathmandu-traffic/: 7 Wikimedia Commons photos (CC BY / BY-SA), authors in that folder's README.md · assets/audio/sfx/horn.wav: in-house (ffmpeg)
+- assets/audio/sfx/{whistle,scooter_peep,traffic_bed,ghanti}.wav: in-house, synthesised by scripts/generators/generate_kathmandu_sfx.py (2026-12-08), no attribution
