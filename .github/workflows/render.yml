@@ -1,0 +1,89 @@
+# Cloud render of a Katha Srijana reel (AI-voice reels), so a cut can be watched without the Mac.
+# Runs the same pipeline as on the Mac: voice → prep → cues → mix → render, on Linux CPU.
+#   - push to a branch named ks-NNN-* renders ks_NNN
+#   - or Actions → "Render reel" → Run workflow, with the reel number
+# Output: the run's "ks_NNN-render" artifact (final.mp4, sheet.jpg, cue files). Nothing is posted anywhere.
+name: Render reel
+
+on:
+  push:
+    branches: ["ks-*"]
+    paths: ["projects/**", "src/**", "scripts/**", "assets/**", ".github/workflows/render.yml"]
+  workflow_dispatch:
+    inputs:
+      reel:
+        description: "Reel number, e.g. 001"
+        required: true
+        default: "001"
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      REEL_GL: swangle
+      HF_HOME: ${{ github.workspace }}/.hf
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Which reel
+        id: reel
+        run: |
+          if [ -n "${{ github.event.inputs.reel }}" ]; then n="${{ github.event.inputs.reel }}"
+          else n=$(echo "${GITHUB_REF_NAME}" | sed -E 's/^ks-([0-9]{3}).*/\1/'); fi
+          echo "n=$n" >> "$GITHUB_OUTPUT"; echo "Rendering ks_$n"
+
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm }
+
+      - name: System packages
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-core
+
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+            .hf
+          key: render-py-v1
+
+      - name: Python envs (voice + alignment/mix)
+        run: |
+          python -m venv .venv-tts
+          .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          .venv-tts/bin/pip install -q "kokoro>=0.9.4" soundfile numpy
+          python -m venv .venv
+          .venv/bin/pip install -q numpy scipy soundfile stable-ts faster-whisper
+
+      - name: Node deps
+        run: npm ci && npx remotion browser ensure
+
+      - name: Voice
+        run: python3 scripts/reel.py voice ${{ steps.reel.outputs.n }}
+      - name: Prep (align words, captions)
+        run: python3 scripts/reel.py prep ${{ steps.reel.outputs.n }}
+      - name: Cues (scene anchors, SFX, music)
+        run: |
+          c=projects/ks_${{ steps.reel.outputs.n }}/work/cues.py
+          if [ -f "$c" ]; then python3 "$c"; else echo "no cues.py, using committed sfx.json/audio.json"; fi
+      - name: Mix
+        run: python3 scripts/reel.py mix ${{ steps.reel.outputs.n }}
+      - name: Render
+        run: python3 scripts/reel.py render ${{ steps.reel.outputs.n }}
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ks_${{ steps.reel.outputs.n }}-render
+          retention-days: 14
+          path: |
+            outputs/ks_${{ steps.reel.outputs.n }}/final.mp4
+            projects/ks_${{ steps.reel.outputs.n }}/work/sheet.jpg
+            projects/ks_${{ steps.reel.outputs.n }}/work/*.json
+            projects/ks_${{ steps.reel.outputs.n }}/work/captions.ts
+            projects/ks_${{ steps.reel.outputs.n }}/work/script_check.md

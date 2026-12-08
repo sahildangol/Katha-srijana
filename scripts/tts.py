@@ -63,7 +63,10 @@ def resample(audio: np.ndarray, sr: int) -> np.ndarray:
 
 
 def kokoro(texts: list[str], cfg: dict) -> list[np.ndarray]:
-    from mlx_audio.tts.utils import load_model
+    try:
+        from mlx_audio.tts.utils import load_model
+    except ImportError:  # Linux / CI: the same Kokoro-82M weights via the PyTorch `kokoro` package
+        return kokoro_torch(texts, cfg)
 
     model = load_model(cfg.get("model", "prince-canuma/Kokoro-82M"))
     clips = []
@@ -78,6 +81,17 @@ def kokoro(texts: list[str], cfg: dict) -> list[np.ndarray]:
 
 
 
+
+
+def kokoro_torch(texts: list[str], cfg: dict) -> list[np.ndarray]:
+    from kokoro import KPipeline
+
+    pipe = KPipeline(lang_code=cfg.get("lang", "a"), repo_id="hexgrad/Kokoro-82M")
+    clips = []
+    for text in texts:
+        parts = [np.asarray(audio, dtype=np.float32) for _, _, audio in pipe(text, voice=cfg.get("voice", "af_heart"), speed=cfg.get("speed", 1.0))]
+        clips.append(resample(np.concatenate(parts), 24000))
+    return clips
 
 
 def tempo(audio: np.ndarray, factor: float) -> np.ndarray:

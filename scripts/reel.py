@@ -43,7 +43,7 @@ GRADE = (  # face plate grade (A/B approved on video_009): tame the lime wall, w
     "colorbalance=rs=0.015:bs=-0.025:rm=0.025:bm=-0.015:rh=0.01,unsharp=5:5:0.6:5:5:0,vignette=angle=PI/6:mode=forward,"
     f"scale={TOK['canvas']['width']}:{TOK['canvas']['height']}:flags=lanczos,setsar=1"
 )
-LINKS = {"fonts": "brand/typography", "music": "assets/audio/music", "sfx": "assets/audio/sfx", "overlays": "assets/overlays"}
+LINKS = {"fonts": "brand/typography", "music": "assets/audio/music", "sfx": "assets/audio/sfx", "overlays": "assets/overlays", "graphics": "assets/graphics"}
 
 
 def power_profile() -> dict:
@@ -205,7 +205,7 @@ def cmd_render(p: Path, draft: bool, frames: str | None) -> int:
     out = work / ("draft.mp4" if partial else "video.mp4")
     # --gl=angle: GPU compositing (Metal on Apple Silicon). Drafts also use the hardware
     # encoder; finals keep x264 CRF 16 for quality (encoding is a small share of render time).
-    cmd = ["npx", "remotion", "render", str(entry), "main", str(out), f"--public-dir={work / 'public'}", "--muted", "--log=error", "--gl=angle"]
+    cmd = ["npx", "remotion", "render", str(entry), "main", str(out), f"--public-dir={work / 'public'}", "--muted", "--log=error", f"--gl={os.environ.get('REEL_GL', 'angle')}"]  # CI (no GPU): REEL_GL=swangle
     cmd += ["--hardware-acceleration=if-possible"] if partial else ["--crf=16"]
     cmd.append(f"--concurrency={PROFILE['workers']}")
     if draft:
