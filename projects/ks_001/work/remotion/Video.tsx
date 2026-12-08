@@ -89,7 +89,7 @@ const PlaceTag: React.FC<{ t: number; at: number; out: number; place: string; de
   const o = ramp(t, at, 0.5) * (1 - ramp(t, out, 0.35));
   if (o <= 0) return null;
   return (
-    <div style={{ position: "absolute", right: 70, top: 262, opacity: o, padding: "14px 26px", borderRadius: 28, background: "#FBF8F1", border: `3px solid ${katha.ink}`, boxShadow: "0 14px 30px rgba(20,32,31,0.14)", fontFamily: font, textAlign: "right" }}>
+    <div style={{ position: "absolute", right: 70, top: 400, opacity: o, padding: "14px 26px", borderRadius: 28, background: "#FBF8F1", border: `3px solid ${katha.ink}`, boxShadow: "0 14px 30px rgba(20,32,31,0.14)", fontFamily: font, textAlign: "right" }}>
       <div style={{ fontWeight: 900, fontSize: 44, color: katha.ink, lineHeight: 1.05 }}>{place} <span style={{ color: katha.tealDeep }}>{dev}</span></div>
       <div style={{ fontWeight: 700, fontSize: 28, letterSpacing: 2, color: katha.marigoldDeep }}>{time}</div>
     </div>
@@ -114,7 +114,7 @@ const Hook: React.FC<SceneProps> = ({ start }) => {
       <Ground />
       <Rider t={t} x={rx} y={HERO[1]} scale={1} speed={t < 1.0 ? 0.8 : 0} mood={t < A.best ? "happy" : "smug"} glasses={t >= A.best} helmet="mirror" />
       <Crown t={t} at={A.best - 0.1} x={HEAD[0] + (rx - HERO[0])} y={HEAD[1]} />
-      <Callout t={t} at={A.according} x={HEAD[0] + 40} y={HEAD[1] - 50} lx={820} ly={520} text="Self-declared" color={katha.tealDeep} size={34} />
+      <Callout t={t} at={A.according} x={HEAD[0] + 40} y={HEAD[1] - 50} lx={560} ly={520} text="Self-declared" color={katha.tealDeep} size={34} />
     </AbsoluteFill>
   );
 };
@@ -295,7 +295,7 @@ const Punch: React.FC<SceneProps> = ({ start }) => {
       <Ground />
       <Rider t={t} x={HERO[0]} y={HERO[1]} scale={1} speed={0} mood="cool" glasses helmet="mirror" />
       <Crown t={t} at={A.punch - 0.1} x={HEAD[0]} y={HEAD[1]} />
-      <Callout t={t} at={A.according2} x={HERO[0] + 60} y={HERO[1] - 300} lx={820} ly={560} text="Rs 3,000 poorer" color={katha.sindoor} ink={katha.ink} size={34} />
+      <Callout t={t} at={A.according2} x={HERO[0] + 60} y={HERO[1] - 300} lx={560} ly={560} text="Rs 3,000 poorer" color={katha.sindoor} ink={katha.ink} size={34} />
     </AbsoluteFill>
   );
 };
@@ -318,9 +318,9 @@ const TagChip: React.FC<{ t: number; at: number; x: number; y: number }> = ({ t,
   if (t < at) return null;
   const p = springIn(t, at, 220, 14);
   return (
-    <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%, 0) scale(${p})`, transformOrigin: "50% 0%" }}>
-      <div style={{ width: 0, height: 0, margin: "0 auto", borderLeft: "18px solid transparent", borderRight: "18px solid transparent", borderBottom: `18px solid ${katha.ink}` }} />
+    <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%, -100%) scale(${p})`, transformOrigin: "50% 100%" }}>
       <div style={{ padding: "16px 34px", borderRadius: 18, background: katha.ink, color: "#F4EEE2", fontFamily: font, fontWeight: 800, fontSize: 48, whiteSpace: "nowrap" }}>@your_suman</div>
+      <div style={{ width: 0, height: 0, margin: "0 auto", borderLeft: "18px solid transparent", borderRight: "18px solid transparent", borderTop: `18px solid ${katha.ink}` }} />
     </div>
   );
 };
@@ -333,7 +333,7 @@ const Cta: React.FC<SceneProps> = ({ start }) => {
       <Ground />
       <Rider t={t} x={HERO[0]} y={HERO[1]} scale={1} speed={0} mood="smug" glasses helmet="mirror" />
       <Crown t={t} at={start} x={HEAD[0]} y={HEAD[1]} />
-      <TagChip t={t} at={A.cta - 0.05} x={HERO[0] - 40} y={HERO[1] - 250} />
+      <TagChip t={t} at={A.cta - 0.05} x={HEAD[0]} y={HEAD[1] - 110} />
     </AbsoluteFill>
   );
 };
