@@ -23,7 +23,8 @@ Goal: a premium, retention-first reel a business would pay for. Work autonomousl
    scene, reveal and SFX starts on a printed onset. Verified exceptions → `work/onsets.json` → `align --onsets`.
 6. Build `work/remotion/Video.tsx` (+ scene files) from the template. Grep `src/reusable/registry.json` and
    `src/series/*/README.md` first; import by path; extend, never copy. Keep `<KathaMark/>` (corner) on and end
-   on the Katha end card (inline mark + "Made by Katha Srijana" + "DM REEL for a free first edit").
+   on the Katha end card (inline mark + "Made by Katha Srijana" + handle). Never put the DM/free-edit offer in
+   the video; it stays in the post caption.
    Stills for 4–6 key moments, then one draft if needed:
    `npx remotion still projects/ks_NNN/work/remotion/index.ts main /tmp/s.jpg --frame=F --scale=0.5 --public-dir=projects/ks_NNN/work/public`
    `reel.py render NNN --draft` / `--frames A-B`. View ≤ 6 images per turn.

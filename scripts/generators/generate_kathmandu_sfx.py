@@ -5,6 +5,7 @@ Writes to assets/audio/sfx/, each peak-levelled to -3.1 dBFS, 48 kHz stereo:
   scooter_peep.wav  thin scooter horn "peep-peep" (0.45 s)
   traffic_bed.wav   12 s jam ambience: engine rumble + scattered distant horns (loop-safe edges)
   ghanti.wav        small temple bell strike, long ring (3.2 s)
+  scratch.wav       comedy record scratch for a freeze-frame (0.42 s)
 
 Run: python3 scripts/generators/generate_kathmandu_sfx.py
 """
@@ -122,8 +123,20 @@ def ghanti(dur: float = 3.2) -> np.ndarray:
     return (x + strike) * env(len(t), 0.001, 0.3)
 
 
+def scratch(dur: float = 0.42) -> np.ndarray:
+    t = t_axis(dur)
+    # Back-and-forth vinyl scratch: a noisy tone whose pitch swoops up then down, gated by the hand motion.
+    sweep = np.where(t < 0.16, 300 + 2600 * np.clip(t / 0.16, 0, 1) ** 1.5, 2900 - 2500 * np.clip((t - 0.16) / (dur - 0.16), 0, 1) ** 0.8)
+    phase = 2 * np.pi * np.cumsum(sweep) / SR
+    grit = band(rng.standard_normal(len(t)), 500, 6000)
+    x = np.sin(phase) * 0.6 + np.sin(2.01 * phase) * 0.25 + grit * 0.35 * np.abs(np.sin(phase * 0.5))
+    gate = np.clip(np.sin(np.pi * t / 0.16), 0, 1) ** 0.5 * (t < 0.16) + (t >= 0.17) * np.exp(-(t - 0.17) / 0.18)
+    return lowpass(x * gate, 7000) * env(len(t), 0.004, 0.06)
+
+
 if __name__ == "__main__":
     save("whistle.wav", whistle())
     save("scooter_peep.wav", scooter_peep())
     save("traffic_bed.wav", traffic_bed(), width=0.011)
     save("ghanti.wav", ghanti(), width=0.004)
+    save("scratch.wav", scratch())

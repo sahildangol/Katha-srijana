@@ -1012,7 +1012,7 @@
     },
     {
       "name": "katha-end-card",
-      "purpose": "Closing card: कथा mark, 'Made by Katha Srijana', DM REEL chip, handle; night or day.",
+      "purpose": "Closing card: कथा mark, 'Made by Katha Srijana', handle, optional line pill (no DM offer in videos); night or day.",
       "category": "brand",
       "location": "src/reusable/KathaEndCard.tsx",
       "keywords": [

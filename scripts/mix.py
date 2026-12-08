@@ -63,7 +63,7 @@ SFX = {
     "stent_click": ("stent_click.wav", -25), "sticky_tick": ("sticky_tick.wav", -29), "flow_rush": ("flow_rush.wav", -23),
     "clot_thud": ("clot_thud.wav", -20), "dial_102": ("dial_102.wav", -28), "end_chime": ("end_chime.wav", -24), "horn": ("horn.wav", -19),
     "whistle": ("whistle.wav", -22), "scooter_peep": ("scooter_peep.wav", -22), "traffic_bed": ("traffic_bed.wav", -31),
-    "ghanti": ("ghanti.wav", -24),
+    "ghanti": ("ghanti.wav", -24), "scratch": ("scratch.wav", -21),
 }
 
 

@@ -42,6 +42,7 @@ Every cue needs a visible cause on that frame. All files are levelled to a −3.
 | scooter_peep | `scooter_peep.wav` | thin scooter "peep-peep" (0.45 s); a scooter or bike honks |
 | traffic_bed | `traffic_bed.wav` | 12 s Kathmandu jam ambience: engine rumble + distant horns; scene is a busy road (chain cues 11 s apart, `dur` to cut) |
 | ghanti | `ghanti.wav` | small temple bell, 3.2 s ring; a bell, a home or puja moment, warm end card |
+| scratch | `scratch.wav` | comedy record scratch (0.42 s); the frame freezes on a gag ("caught!") |
 
 Licence: all in-house (`whoosh`…`riser` project-supplied, the rest synthesised). Rules: no cue
 under plain talking-head speech, no loud hit over a key word, no shower in the last 20 s.

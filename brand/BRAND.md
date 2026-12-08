@@ -49,7 +49,7 @@ keywords marigold with ink stroke; no caption while a full-screen title says the
 
 ## Logo
 `<KathaMark/>` top-right on every reel (96 px, 90% opacity). End card: inline mark 320 px + "Made by Katha Srijana"
-+ "DM REEL for a free first edit". File: `brand/logos/katha-mark.png` (recreated from the profile picture; replace
++ handle. No offer in the video: "DM REEL for a free first edit" goes only in the post caption. File: `brand/logos/katha-mark.png` (recreated from the profile picture; replace
 with the original file if one exists and re-sample `teal`).
 
 ## Voice

@@ -98,7 +98,7 @@ jobs:
           d=$(mktemp -d)
           cp outputs/ks_$n/final.mp4 "$d/ks_$n.mp4"
           cp projects/ks_$n/work/sheet.jpg "$d/ks_${n}_sheet.jpg"
-          ffmpeg -hide_banner -loglevel error -y -ss 1.6 -i outputs/ks_$n/final.mp4 -frames:v 1 "$d/ks_${n}_cover.jpg"
+          ffmpeg -hide_banner -loglevel error -y -ss 2.4 -i outputs/ks_$n/final.mp4 -frames:v 1 "$d/ks_${n}_cover.jpg"
           cd "$d"
           git init -q && git checkout -q -b renders
           git config user.name "render-bot" && git config user.email "actions@github.com"

@@ -1,4 +1,5 @@
-// katha-end-card — closing card: कथा mark, "Made by Katha Srijana", DM REEL offer, handle. Works by night or day.
+// katha-end-card — closing card: कथा mark, "Made by Katha Srijana", handle; optional `line` pill. Works by night or day.
+// No offer by default: the free-edit / DM offer lives in the post caption, never in the video.
 import React from "react";
 import { font, katha } from "../theme";
 import { KathaMark } from "./KathaMark";
@@ -8,7 +9,7 @@ export const KathaEndCard: React.FC<{ t: number; at: number; dark?: boolean; lin
   t,
   at,
   dark = true,
-  line = "DM “REEL” for a free first edit",
+  line,
 }) => {
   if (t < at) return null;
   const a = ramp(t, at, 0.7);
@@ -23,7 +24,7 @@ export const KathaEndCard: React.FC<{ t: number; at: number; dark?: boolean; lin
       <div style={{ marginTop: 56, opacity: b, transform: `translateY(${(1 - b) * 24}px)`, fontFamily: font, fontWeight: 800, fontSize: 60, color: ink }}>
         Made by Katha Srijana
       </div>
-      <div
+      {line ? (<div
         style={{
           marginTop: 30,
           opacity: c,
@@ -39,7 +40,7 @@ export const KathaEndCard: React.FC<{ t: number; at: number; dark?: boolean; lin
         }}
       >
         {line}
-      </div>
+      </div>) : null}
       <div style={{ marginTop: 26, opacity: c * 0.8, fontFamily: font, fontWeight: 600, fontSize: 36, color: ink }}>@katha.srijana</div>
     </div>
   );
