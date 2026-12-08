@@ -285,7 +285,7 @@ const Twist: React.FC<SceneProps> = ({ start }) => {
 };
 
 // ── Heart (night) ─────────────────────────────────────────────────────────────
-const Heart: React.FC<SceneProps> = ({ start }) => {
+const Heart: React.FC<SceneProps> = ({ start, end }) => {
   const t = useT(start);
   const minute = 40 + Math.min(14, (t - start) * 3);
   const rx = -420 + 760 * ramp(t, A.minutes + 0.6, 1.1);
