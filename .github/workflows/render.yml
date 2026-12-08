@@ -20,6 +20,9 @@ concurrency:
   group: render-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: write
+
 jobs:
   render:
     runs-on: ubuntu-latest
@@ -87,3 +90,19 @@ jobs:
             projects/ks_${{ steps.reel.outputs.n }}/work/*.json
             projects/ks_${{ steps.reel.outputs.n }}/work/captions.ts
             projects/ks_${{ steps.reel.outputs.n }}/work/script_check.md
+
+      - name: Publish to the renders branch (watch on GitHub, fetch from anywhere)
+        if: success()
+        run: |
+          n=${{ steps.reel.outputs.n }}
+          d=$(mktemp -d)
+          cp outputs/ks_$n/final.mp4 "$d/ks_$n.mp4"
+          cp projects/ks_$n/work/sheet.jpg "$d/ks_${n}_sheet.jpg"
+          ffmpeg -hide_banner -loglevel error -y -ss 1.6 -i outputs/ks_$n/final.mp4 -frames:v 1 "$d/ks_${n}_cover.jpg"
+          cd "$d"
+          git init -q && git checkout -q -b renders
+          git config user.name "render-bot" && git config user.email "actions@github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git fetch -q --depth 1 origin renders && git reset -q --soft origin/renders || true
+          printf "# Renders\n\nLatest cloud renders. Click a .mp4 → View raw to play.\n" > README.md
+          git add -A && git commit -q -m "ks_$n from ${GITHUB_REF_NAME}@${GITHUB_SHA::7}" && git push -q origin renders
