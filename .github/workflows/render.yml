@@ -58,7 +58,7 @@ jobs:
           .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           .venv-tts/bin/pip install -q "kokoro>=0.9.4" soundfile numpy
           python -m venv .venv
-          .venv/bin/pip install -q numpy scipy soundfile stable-ts faster-whisper "av<15"
+          .venv/bin/pip install -q numpy scipy soundfile stable-ts faster-whisper "av>=13,<15" --only-binary=av
 
       - name: Node deps
         run: npm ci && npx remotion browser ensure
